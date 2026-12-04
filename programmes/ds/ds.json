@@ -1,4 +1,152 @@
 {
     "source": "https://maths-cpge.fr/devoirs/",
-    "devoirs": []
+    "devoirs": [
+        {
+            "titre": "DM1",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm01-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm01-sujet.pdf"
+        },
+        {
+            "titre": "DM1",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm01-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm01-corrige.pdf"
+        },
+        {
+            "titre": "DM2",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm02-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm02-sujet.pdf"
+        },
+        {
+            "titre": "DM2",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm02-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm02-corrige.pdf"
+        },
+        {
+            "titre": "DM3",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm03-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm03-sujet.pdf"
+        },
+        {
+            "titre": "DM3",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm03-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm03-corrige.pdf"
+        },
+        {
+            "titre": "DM4",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm04-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm04-sujet.pdf"
+        },
+        {
+            "titre": "DM4",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm04-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm04-corrige.pdf"
+        },
+        {
+            "titre": "DM5",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm05-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm05-sujet.pdf"
+        },
+        {
+            "titre": "DM5",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm05-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm05-corrige.pdf"
+        },
+        {
+            "titre": "DM6",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm06-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm06-sujet.pdf"
+        },
+        {
+            "titre": "DM6",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm06-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm06-corrige.pdf"
+        },
+        {
+            "titre": "DM7",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm07-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm07-sujet.pdf"
+        },
+        {
+            "titre": "DM7",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm07-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm07-corrige.pdf"
+        },
+        {
+            "titre": "DM8",
+            "type": "DM",
+            "partie": "sujet",
+            "fichier": "pdf/dm08-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm08-sujet.pdf"
+        },
+        {
+            "titre": "DS1",
+            "type": "DS",
+            "partie": "sujet",
+            "fichier": "pdf/ds01-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds01-sujet.pdf"
+        },
+        {
+            "titre": "DS1",
+            "type": "DS",
+            "partie": "corrige",
+            "fichier": "pdf/ds01-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds01-corrige.pdf"
+        },
+        {
+            "titre": "DS2",
+            "type": "DS",
+            "partie": "sujet",
+            "fichier": "pdf/ds02-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds02-sujet.pdf"
+        },
+        {
+            "titre": "DS2",
+            "type": "DS",
+            "partie": "corrige",
+            "fichier": "pdf/ds02-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds02-corrige.pdf"
+        },
+        {
+            "titre": "DS3",
+            "type": "DS",
+            "partie": "sujet",
+            "fichier": "pdf/ds03-sujet.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds03-sujet.pdf"
+        },
+        {
+            "titre": "DS3",
+            "type": "DS",
+            "partie": "corrige",
+            "fichier": "pdf/ds03-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/ds03-corrige.pdf"
+        }
+    ]
 }
