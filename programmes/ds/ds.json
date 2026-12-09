@@ -107,6 +107,13 @@
             "source": "https://maths-cpge.fr/docs/devoirs/dm08-sujet.pdf"
         },
         {
+            "titre": "DM8",
+            "type": "DM",
+            "partie": "corrige",
+            "fichier": "pdf/dm08-corrige.pdf",
+            "source": "https://maths-cpge.fr/docs/devoirs/dm08-corrige.pdf"
+        },
+        {
             "titre": "DM9",
             "type": "DM",
             "partie": "sujet",
