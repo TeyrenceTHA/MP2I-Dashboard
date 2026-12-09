@@ -171,6 +171,11 @@
       "url": "ch11-td-complementaire.pdf"
     },
     {
+      "chapitre": "ch11",
+      "type": "correction",
+      "url": "ch11-td-correction.pdf"
+    },
+    {
       "chapitre": "ch12",
       "type": "cours",
       "url": "ch12-cours.pdf"
@@ -199,6 +204,16 @@
       "chapitre": "ch14",
       "type": "td",
       "url": "ch14-td.pdf"
+    },
+    {
+      "chapitre": "ch15",
+      "type": "cours",
+      "url": "ch15-cours.pdf"
+    },
+    {
+      "chapitre": "ch15",
+      "type": "td",
+      "url": "ch15-td.pdf"
     }
   ]
 }
