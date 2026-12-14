@@ -186,6 +186,11 @@
       "url": "ch12-td.pdf"
     },
     {
+      "chapitre": "ch12",
+      "type": "correction",
+      "url": "ch12-td-correction.pdf"
+    },
+    {
       "chapitre": "ch13",
       "type": "cours",
       "url": "ch13-cours.pdf"
@@ -194,6 +199,11 @@
       "chapitre": "ch13",
       "type": "td",
       "url": "ch13-td.pdf"
+    },
+    {
+      "chapitre": "ch13",
+      "type": "correction",
+      "url": "ch13-td-correction.pdf"
     },
     {
       "chapitre": "ch14",
@@ -206,6 +216,11 @@
       "url": "ch14-td.pdf"
     },
     {
+      "chapitre": "ch14",
+      "type": "correction",
+      "url": "ch14-td-correction.pdf"
+    },
+    {
       "chapitre": "ch15",
       "type": "cours",
       "url": "ch15-cours.pdf"
@@ -214,6 +229,21 @@
       "chapitre": "ch15",
       "type": "td",
       "url": "ch15-td.pdf"
+    },
+    {
+      "chapitre": "ch15",
+      "type": "correction",
+      "url": "ch15-td-correction.pdf"
+    },
+    {
+      "chapitre": "ch16",
+      "type": "cours",
+      "url": "ch16-cours.pdf"
+    },
+    {
+      "chapitre": "ch16",
+      "type": "td",
+      "url": "ch16-td.pdf"
     }
   ]
 }
