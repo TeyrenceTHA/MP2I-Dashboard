@@ -236,6 +236,11 @@
       "url": "ch15-td-correction.pdf"
     },
     {
+      "chapitre": "ch15",
+      "type": "correction",
+      "url": "ch15-td-correction-bis.pdf"
+    },
+    {
       "chapitre": "ch16",
       "type": "cours",
       "url": "ch16-cours.pdf"
