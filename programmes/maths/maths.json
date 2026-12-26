@@ -2,6 +2,12 @@
     "source": "https://maths-cpge.fr/colles/",
     "programmes": [
         {
+            "semaine": "Colle 13",
+            "titre": "Programme détaillé",
+            "fichier": "pdf/colle13.pdf",
+            "source": "https://maths-cpge.fr/docs/colles/colle13.pdf"
+        },
+        {
             "semaine": "Colle 12",
             "titre": "Programme détaillé",
             "fichier": "pdf/colle12.pdf",
